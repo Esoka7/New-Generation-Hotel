@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservation - New Generation Hotel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body style="background:#f5f5f5; font-family:'Open Sans',sans-serif;">
+    <section class="py-16">
+        <div class="text-center mb-10">
+            <div class="text-lg text-yellow-900 mb-2" style="color: #22655e;">GET THE BEST RATE</div>
+            <h2 class="text-4xl font-serif font-bold mb-4" style="color:#22655e;">CHOOSE YOUR ROOM</h2>
+        </div>
+        <form class="w-full px-4 flex flex-wrap justify-center items-center gap-6" style="background:#22655e; padding:40px 0;">
+            <div class="flex flex-col items-start bg-white px-8 py-6" style="min-width:300px;">
+                <label for="checkin" class="text-xl font-serif mb-2" style="color:#22655e;">14 OCT 2025</label>
+                <div class="flex items-center gap-2">
+                    <input type="date" id="checkin" name="checkin" class="border-none text-xl font-serif" style="color:#c7ad6b; background:transparent; outline:none;">
+                    <span class="material-icons" style="color:#22655e;">&#128197;</span>
+                </div>
+            </div>
+            <div class="flex flex-col items-start bg-white px-8 py-6" style="min-width:300px;">
+                <label for="checkout" class="text-xl font-serif mb-2" style="color:#22655e;">15 OCT 2025</label>
+                <div class="flex items-center gap-2">
+                    <input type="date" id="checkout" name="checkout" class="border-none text-xl font-serif" style="color:#c7ad6b; background:transparent; outline:none;">
+                    <span class="material-icons" style="color:#22655e;">&#128197;</span>
+                </div>
+            </div>
+            <div class="flex flex-col items-start bg-white px-8 py-6" style="min-width:300px;">
+                <label for="adults" class="text-xl font-serif mb-2" style="color:#22655e;">ADULT - 2</label>
+                <select id="adults" name="adults" class="border-none text-xl font-serif" style="color:#22655e; background:transparent; outline:none;">
+                    <option value="1">1</option>
+                    <option value="2" selected>2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                </select>
+            </div>
+            <div class="flex flex-col items-start bg-white px-8 py-6" style="min-width:300px;">
+                <label for="children" class="text-xl font-serif mb-2" style="color:#c7ad6b;">CHILD - 0</label>
+                <select id="children" name="children" class="border-none text-xl font-serif" style="color:#c7ad6b; background:transparent; outline:none;">
+                    <option value="0" selected>0</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                </select>
+            </div>
+            <button type="submit" class="bg-gray-800 text-yellow-900 font-serif text-3xl px-20 py-6" style="background:#393530; color:#c7ad6b; min-width:300px;">SEARCH</button>
+        </form>
+    </section>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Reservation Page</h1>
+
+    
+</body>
+</html>

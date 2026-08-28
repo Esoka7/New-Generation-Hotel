@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Luxe Haven</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Open+Sans:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Style.css">
+  
+</head>
+<body>
+  <div style="min-height:100vh;display:flex;flex-direction:column;">
+    <header class="bg-white bg-opacity-90 shadow-md sticky top-0 z-10">
+      <div class="container mx-auto flex justify-between items-center px-4 py-2">
+        <div class="flex items-center">
+          <span class="text-green-600 mr-2">🏡</span>
+          <h1 class="text-xl font-semibold text-gray-800">New Generation Hotel</h1>
+        </div>
+        <nav class="flex space-x-6">
+          <a href="home.html" class="text-gray-600 hover:text-gray-800">Home</a>
+          <a href="#rooms" class="text-gray-600 hover:text-gray-800">Rooms</a>
+          <a href="#gallery" class="text-gray-600 hover:text-gray-800">Gallery</a>
+          <a href="#contact" class="text-gray-600 hover:text-gray-800">Contact</a>
+        </nav>
+        <a href="login.html" class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600 transition">Sign In</a>
+      </div>
+    </header>
+
+    <div class="content py-16 text-center" style="flex:1;">
+      <h2 class="text-7xl font-serif ">Indulge In Timeless Comfort At <br>New Generation Hotel</h2>
+      <br>
+      <p>Where elegance meets serenity in the heart of Agege</p>
+      <br>
+
+  <a href="Reservation.html" class="bg-green-500 text-white px-10 py-5 text-2xl font-bold rounded-xl shadow-lg hover:bg-green-600 transition transform hover:scale-105 inline-block" style="border-radius: 16px; text-decoration:none;">Book Now</a>
+
+    </div>
+
+    <section class="py-12 bg-white bg-opacity-90">
+      <div class="container mx-auto px-4">
+        <h3 class="text-3xl font-serif text-gray-800 text-center mb-8">Explore Our Offerings</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Executive Room Container -->
+          <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+            <img src="Images/Executive.jpeg" alt="Executive Room" class="w-full h-48 object-cover">
+            <div class="p-4 text-center">
+              <h4 class="text-xl font-semibold text-gray-800">Executive Room</h4>
+              <p class="text-gray-600 mt-2">Luxury and comfort in every detail.</p>
+            </div>
+          </div>
+
+          <!-- Standard Rooms Container -->
+          <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+            <img src="Images/Standard.jpeg" alt="Standard Rooms" class="w-full h-48 object-cover">
+            <div class="p-4 text-center">
+              <h4 class="text-xl font-semibold text-gray-800">Standard Rooms</h4>
+              <p class="text-gray-600 mt-2">Cozy and affordable elegance.</p>
+            </div>
+          </div>
+
+          <!-- BAR Container -->
+          <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+            <img src="Images/Bar.jpg" alt="BAR" class="w-full h-48 object-cover">
+            <div class="p-4 text-center">
+              <h4 class="text-xl font-semibold text-gray-800">BAR</h4>
+              <p class="text-gray-600 mt-2">Enjoy premium drinks and ambiance.</p>
+            </div>
+          </div>
+
+          <!-- Club Container -->
+          <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition duration-300">
+            <img src="Images/Club.jpeg" alt="Club" class="w-full h-48 object-cover">
+            <div class="p-4 text-center">
+              <h4 class="text-xl font-semibold text-gray-800">Club/Nightlfe</h4>
+              <p class="text-gray-600 mt-2">Exclusive nightlife experience.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <footer class="bg-green-100 text-gray-800 py-6" style="margin-top:auto;">
+      <div class="container mx-auto px-4 flex justify-between items-center">
+        <span>New Generation Hotel &copy; 2025</span>
+        <span>Contact us: <a href="mailto:info@luxehav.com" class="hover:text-green-600">info@NGH.com</a> | +234 810 319 5042</span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

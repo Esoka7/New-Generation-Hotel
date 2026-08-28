@@ -1,0 +1,61 @@
+body {
+  font-family: 'Open Sans', sans-serif;
+  background: url(Images/Agege.jpg) no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+    }
+    body::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(to bottom, rgba(255, 255, 255, 0.8), rgba(212, 244, 221, 0.5));
+      z-index: -1;
+    }
+    .content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 60vh;
+    }
+    /* Luxe Haven Heading & Paragraph Styling */
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem; /* large elegant look */
+  font-weight: 800;
+  color: white;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.25rem;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  letter-spacing: 0.5px;
+}
+
+
+.footer {
+    background-color: rgba(255, 255, 255, 0.8);
+    margin-top: auto;
+    font-size: 12px;
+    position: absolute;
+    bottom: 10px;
+    right: 20px;
+    display: flex;
+    
+}
+
+.footer a {
+    color: black;
+    text-decoration: none;
+    margin: 0 10px;
+}
